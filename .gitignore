@@ -1,0 +1,4 @@
+/var/
+/docs/
+__pycache__/
+*.pyc
